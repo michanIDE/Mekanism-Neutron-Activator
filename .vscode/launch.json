@@ -9,7 +9,7 @@
         "group": "Mod Development - mekanismneutronactivator",
         "order": 0
       },
-      "projectName": "mekanismneutronactivator",
+      "projectName": "mekanismneutronactivator-mekanismneutronactivator_1.21.1",
       "mainClass": "net.neoforged.devlaunch.Main",
       "args": [
         "@D:\\minecraftData\\mod\\mekanismneutronactivator\\mekanismneutronactivator_1.21.1\\build\\moddev\\clientRunProgramArgs.txt"
@@ -31,7 +31,7 @@
         "group": "Mod Development - mekanismneutronactivator",
         "order": 1
       },
-      "projectName": "mekanismneutronactivator",
+      "projectName": "mekanismneutronactivator-mekanismneutronactivator_1.21.1",
       "mainClass": "net.neoforged.devlaunch.Main",
       "args": [
         "@D:\\minecraftData\\mod\\mekanismneutronactivator\\mekanismneutronactivator_1.21.1\\build\\moddev\\dataRunProgramArgs.txt"
@@ -53,7 +53,7 @@
         "group": "Mod Development - mekanismneutronactivator",
         "order": 2
       },
-      "projectName": "mekanismneutronactivator",
+      "projectName": "mekanismneutronactivator-mekanismneutronactivator_1.21.1",
       "mainClass": "net.neoforged.devlaunch.Main",
       "args": [
         "@D:\\minecraftData\\mod\\mekanismneutronactivator\\mekanismneutronactivator_1.21.1\\build\\moddev\\gameTestServerRunProgramArgs.txt"
@@ -75,7 +75,7 @@
         "group": "Mod Development - mekanismneutronactivator",
         "order": 3
       },
-      "projectName": "mekanismneutronactivator",
+      "projectName": "mekanismneutronactivator-mekanismneutronactivator_1.21.1",
       "mainClass": "net.neoforged.devlaunch.Main",
       "args": [
         "@D:\\minecraftData\\mod\\mekanismneutronactivator\\mekanismneutronactivator_1.21.1\\build\\moddev\\serverRunProgramArgs.txt"

@@ -19,7 +19,7 @@
         "item": "mekanismgenerators:fusion_reactor_frame"
       },
       "B": {
-        "c": "forge:ingots/bronze"
+        "tag": "c:ingots/bronze"
       }
     },
     "result": {
